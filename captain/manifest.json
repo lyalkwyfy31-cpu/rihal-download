@@ -1,0 +1,37 @@
+{
+  "name": "رِحال كابتن | RIHAL Captain",
+  "short_name": "رِحال كابتن",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ar-SY",
+  "background_color": "#240912",
+  "theme_color": "#240912",
+  "description": "رِحال كابتن — الوضع الليلي المريح وإدارة الرحلات والأرباح في دمشق",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

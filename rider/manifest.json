@@ -1,0 +1,37 @@
+{
+  "name": "رِحال | RIHAL",
+  "short_name": "رِحال",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ar-SY",
+  "background_color": "#6E0D25",
+  "theme_color": "#6E0D25",
+  "description": "رِحال — فخامة بالتجربة، وسعر يومي واضح للكل (تطبيق الراكب في دمشق)",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
