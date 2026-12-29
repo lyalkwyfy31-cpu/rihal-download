@@ -1,6 +1,6 @@
 {
-  "name": "رِحال كابتن | RIHAL Captain",
-  "short_name": "رِحال كابتن",
+  "name": "RIHAL Captain",
+  "short_name": "RIHAL Captain",
   "start_url": ".",
   "display": "standalone",
   "orientation": "portrait-primary",
@@ -8,7 +8,7 @@
   "lang": "ar-SY",
   "background_color": "#240912",
   "theme_color": "#240912",
-  "description": "رِحال كابتن — الوضع الليلي المريح وإدارة الرحلات والأرباح في دمشق",
+  "description": "RIHAL Captain — Aristocratic Mobility",
   "prefer_related_applications": false,
   "icons": [
     {

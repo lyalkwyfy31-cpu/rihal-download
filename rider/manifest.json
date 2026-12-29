@@ -1,14 +1,14 @@
 {
-  "name": "رِحال | RIHAL",
-  "short_name": "رِحال",
+  "name": "RIHAL",
+  "short_name": "RIHAL",
   "start_url": ".",
   "display": "standalone",
   "orientation": "portrait-primary",
   "dir": "rtl",
   "lang": "ar-SY",
-  "background_color": "#6E0D25",
-  "theme_color": "#6E0D25",
-  "description": "رِحال — فخامة بالتجربة، وسعر يومي واضح للكل (تطبيق الراكب في دمشق)",
+  "background_color": "#6D0E26",
+  "theme_color": "#6D0E26",
+  "description": "RIHAL — Aristocratic Mobility",
   "prefer_related_applications": false,
   "icons": [
     {
